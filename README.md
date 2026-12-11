@@ -22,6 +22,7 @@ Custom Builders for Rock Band 2 Deluxe: Custom Edition (PS2), Amplitude (2003), 
 - [carter](https://github.com/Squididly)
 - [omar-guuu](https://github.com/omar-guuu)
 - [Mega-09](https://github.com/Mega-09)
+- DJX
 
 ## License
 
